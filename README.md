@@ -193,3 +193,7 @@ If this were a real product:
 ## Models
 
 Default is `claude-sonnet-4-6`. The `client.py` module also exposes constants for `claude-opus-4-7` and `claude-haiku-4-5-20251001` for ad-hoc comparison.
+
+## How this was built
+
+I used Claude as a pair-programmer throughout: scoping the problem, scaffolding the repo, drafting the schema, prompts, and eval harness, and iterating on labeling decisions. I wrote and reviewed every commit, made the design calls (what to extract, how to score it, which strategies to compare), hand-labeled the eval set per `data/LABELING.md`, and ran every eval myself. The system is a Claude API wrapper by construction — that is the project — so the README discusses its strengths and limits openly.
