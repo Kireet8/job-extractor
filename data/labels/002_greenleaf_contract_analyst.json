@@ -1,0 +1,18 @@
+{
+  "job_title": "Data Analyst (Contract)",
+  "company": "GreenLeaf Logistics",
+  "location": "Atlanta, GA",
+  "remote_policy": "hybrid",
+  "employment_type": "contract",
+  "seniority_level": "mid",
+  "years_experience_min": 3,
+  "salary": {
+    "min": 135200,
+    "max": 176800,
+    "currency_original": "USD",
+    "period_original": "hour"
+  },
+  "required_skills": ["sql", "python"],
+  "preferred_skills": ["tableau"],
+  "visa_sponsorship": true
+}

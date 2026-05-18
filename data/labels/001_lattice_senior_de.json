@@ -1,0 +1,18 @@
+{
+  "job_title": "Senior Data Engineer",
+  "company": "Lattice Robotics",
+  "location": "Remote (US only)",
+  "remote_policy": "remote_with_restrictions",
+  "employment_type": "full_time",
+  "seniority_level": "senior",
+  "years_experience_min": 6,
+  "salary": {
+    "min": 180000,
+    "max": 230000,
+    "currency_original": "USD",
+    "period_original": "year"
+  },
+  "required_skills": ["python", "sql", "kafka", "flink", "snowflake"],
+  "preferred_skills": ["dbt", "terraform", "ros"],
+  "visa_sponsorship": false
+}

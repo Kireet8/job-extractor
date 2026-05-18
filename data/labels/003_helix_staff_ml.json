@@ -1,0 +1,13 @@
+{
+  "job_title": "Staff Machine Learning Engineer",
+  "company": "Helix Health",
+  "location": "London",
+  "remote_policy": "on_site",
+  "employment_type": "full_time",
+  "seniority_level": "staff",
+  "years_experience_min": 8,
+  "salary": null,
+  "required_skills": ["pytorch"],
+  "preferred_skills": ["dicom", "nifti", "onnx", "tensorrt"],
+  "visa_sponsorship": false
+}

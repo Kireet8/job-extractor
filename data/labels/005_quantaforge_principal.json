@@ -1,0 +1,18 @@
+{
+  "job_title": "Principal Software Engineer — Platform",
+  "company": "Quanta Forge",
+  "location": "Fully Remote (anywhere)",
+  "remote_policy": "remote",
+  "employment_type": "full_time",
+  "seniority_level": "principal",
+  "years_experience_min": 10,
+  "salary": {
+    "min": 250000,
+    "max": 320000,
+    "currency_original": "USD",
+    "period_original": "year"
+  },
+  "required_skills": ["go"],
+  "preferred_skills": ["kubernetes", "rust", "grpc"],
+  "visa_sponsorship": true
+}

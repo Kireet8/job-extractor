@@ -1,0 +1,19 @@
+Software Engineering Intern, Summer 2026
+Tideflow — San Francisco, CA (hybrid, 3 days/week in office)
+
+Tideflow is a 40-person fintech building real-time payment infrastructure.
+
+We're hiring two interns for a 12-week summer program. You'll be paired with a senior engineer and ship a feature end-to-end.
+
+Looking for
+- Currently enrolled in a CS or related degree program
+- Some experience with one of: Go, Rust, Python
+- Curiosity about distributed systems
+
+A plus
+- Side projects on GitHub
+- Any database internals exposure
+
+Pay: $45/hour. Housing stipend available for relocating interns.
+
+US work authorization required. We do not sponsor at this time.

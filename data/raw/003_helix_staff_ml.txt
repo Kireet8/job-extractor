@@ -1,0 +1,22 @@
+Staff Machine Learning Engineer
+Helix Health — London, on-site
+
+Helix is a clinical AI startup building diagnostic tools for radiologists. We're a Series B company with deployments in three NHS trusts.
+
+The role
+You'll be the technical lead on our segmentation model line. The team is six engineers and you'll partner with our clinical lead on what to build next. We expect you to push back on us when you disagree.
+
+Must have
+- 8+ years building production ML systems, ideally with deep learning
+- Strong PyTorch
+- Experience getting models into production in regulated environments
+- Demonstrated leadership — running design reviews, mentoring, owning a roadmap
+
+You probably also have
+- Experience with medical imaging (DICOM, NIfTI)
+- ONNX or TensorRT for inference optimization
+- Published work in the area
+
+Salary: competitive, based on experience. Equity included.
+
+We are unable to sponsor visas for this role. You must have the right to work in the UK.

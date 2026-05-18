@@ -1,0 +1,27 @@
+Principal Software Engineer — Platform
+Quanta Forge | Fully Remote (anywhere)
+
+Quanta Forge is building the infrastructure layer for the next generation of AI-native applications. Our platform serves >10B requests/month across a federated network. We're profitable, 70 people, and growing.
+
+WHAT YOU'LL DO
+- Set technical direction for our core platform group (3 teams, ~15 engineers)
+- Drive cross-cutting initiatives: capacity, reliability, cost
+- Be the engineer everyone turns to for the hardest bugs
+
+REQUIREMENTS
+- 10+ years building distributed systems at scale
+- Deep expertise in Go (we're a Go shop, end to end)
+- Strong fundamentals: networking, storage, scheduling, observability
+- Track record of mentoring senior+ engineers
+- Comfortable working across time zones (we have engineers in EU, US, and APAC)
+
+PREFERRED
+- Public technical writing or open source maintainership
+- Experience with Kubernetes operators
+- Rust
+- gRPC at scale
+
+COMPENSATION
+Base salary $250,000-$320,000 USD plus equity. Salary is location-adjusted by tier (we'll share the bands). Full benefits (health, dental, 401k for US; equivalents elsewhere).
+
+We sponsor visas in countries where we have entities (US, UK, Germany, Singapore). Outside those, we can hire as a contractor.

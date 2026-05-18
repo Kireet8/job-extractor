@@ -1,0 +1,15 @@
+Data Analyst (Contract)
+GreenLeaf Logistics — Hybrid, 2 days/wk in Atlanta, GA
+
+We're a mid-size logistics company looking for a sharp analyst to dig into our shipment data for a 6-month engagement, with possibility to extend.
+
+You'll be working with our ops team to figure out why our on-time delivery rate has been slipping in the southeast. This is a hands-on role — expect to spend most of your time in SQL, with some Python for the messier stuff.
+
+What we need:
+You've done this kind of work before. Probably 3+ years of analyst experience somewhere, with strong SQL skills. You should be comfortable presenting findings to non-technical stakeholders.
+
+It would be a plus if you have experience with logistics or supply chain data, and bonus points for Tableau (we use it for dashboards).
+
+Rate: $65-85/hour depending on experience.
+
+We can sponsor visas for the right candidate.

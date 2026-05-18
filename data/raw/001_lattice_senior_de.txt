@@ -1,0 +1,26 @@
+Senior Data Engineer
+Lattice Robotics — Remote (US only)
+
+About us
+Lattice Robotics builds autonomy software for warehouse robots. We process billions of sensor events daily and the data team owns the pipelines that power perception, planning, and analytics.
+
+What you'll do
+- Own and evolve our streaming pipelines (Kafka + Flink) that ingest sensor data from our fleet
+- Design the warehouse layer (Snowflake) that feeds ML training and BI
+- Mentor two mid-level engineers
+- Partner with perception and planning teams on data contracts
+
+Requirements
+- 6+ years of experience building production data systems
+- Strong Python and SQL
+- Production experience with Kafka and a stream processing framework (Flink, Spark Streaming, or similar)
+- Snowflake or another cloud warehouse
+- Comfortable owning a system end-to-end
+
+Nice to have
+- dbt
+- Experience with robotics, ROS bag files, or other sensor data
+- Terraform
+
+Compensation
+$180,000 - $230,000 base, plus equity and benefits. We are remote in the US only. We do not sponsor work visas at this time.

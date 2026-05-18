@@ -1,0 +1,18 @@
+{
+  "job_title": "Software Engineering Intern, Summer 2026",
+  "company": "Tideflow",
+  "location": "San Francisco, CA",
+  "remote_policy": "hybrid",
+  "employment_type": "internship",
+  "seniority_level": "intern",
+  "years_experience_min": 0,
+  "salary": {
+    "min": 93600,
+    "max": 93600,
+    "currency_original": "USD",
+    "period_original": "hour"
+  },
+  "required_skills": ["go", "rust", "python"],
+  "preferred_skills": [],
+  "visa_sponsorship": false
+}
