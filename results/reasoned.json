@@ -1,0 +1,699 @@
+{
+  "strategy": "reasoned",
+  "n_examples": 5,
+  "n_parsed": 5,
+  "per_field_f1": {
+    "job_title": 1.0,
+    "company": 1.0,
+    "location": 0.8,
+    "remote_policy": 1.0,
+    "employment_type": 1.0,
+    "seniority_level": 1.0,
+    "years_experience_min": 0.8,
+    "visa_sponsorship": 1.0,
+    "required_skills": 0.7142857142857142,
+    "preferred_skills": 0.711111111111111,
+    "salary_min": 1.0,
+    "salary_max": 1.0
+  },
+  "macro_f1": 0.9187830687830688,
+  "total_input_tokens": 11631,
+  "total_output_tokens": 1946,
+  "total_latency_s": 29.161770083985175,
+  "per_example": [
+    {
+      "posting_id": "001_lattice_senior_de",
+      "strategy": "reasoned",
+      "parsed": true,
+      "parse_error": null,
+      "field_scores": [
+        {
+          "field": "job_title",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Senior Data Engineer",
+          "gold_value": "Senior Data Engineer"
+        },
+        {
+          "field": "company",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Lattice Robotics",
+          "gold_value": "Lattice Robotics"
+        },
+        {
+          "field": "location",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Remote (US only)",
+          "gold_value": "Remote (US only)"
+        },
+        {
+          "field": "remote_policy",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "remote_with_restrictions",
+          "gold_value": "remote_with_restrictions"
+        },
+        {
+          "field": "employment_type",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "full_time",
+          "gold_value": "full_time"
+        },
+        {
+          "field": "seniority_level",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "senior",
+          "gold_value": "senior"
+        },
+        {
+          "field": "years_experience_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 6,
+          "gold_value": 6
+        },
+        {
+          "field": "visa_sponsorship",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": false,
+          "gold_value": false
+        },
+        {
+          "field": "required_skills",
+          "correct": null,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "pred_value": [
+            "python",
+            "sql",
+            "kafka",
+            "flink",
+            "snowflake"
+          ],
+          "gold_value": [
+            "python",
+            "sql",
+            "kafka",
+            "flink",
+            "snowflake"
+          ]
+        },
+        {
+          "field": "preferred_skills",
+          "correct": null,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "pred_value": [
+            "dbt",
+            "ros",
+            "terraform"
+          ],
+          "gold_value": [
+            "dbt",
+            "terraform",
+            "ros"
+          ]
+        },
+        {
+          "field": "salary_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 180000.0,
+          "gold_value": 180000.0
+        },
+        {
+          "field": "salary_max",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 230000.0,
+          "gold_value": 230000.0
+        }
+      ],
+      "input_tokens": 2354,
+      "output_tokens": 410,
+      "latency_s": 5.609219999998459
+    },
+    {
+      "posting_id": "002_greenleaf_contract_analyst",
+      "strategy": "reasoned",
+      "parsed": true,
+      "parse_error": null,
+      "field_scores": [
+        {
+          "field": "job_title",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Data Analyst (Contract)",
+          "gold_value": "Data Analyst (Contract)"
+        },
+        {
+          "field": "company",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "GreenLeaf Logistics",
+          "gold_value": "GreenLeaf Logistics"
+        },
+        {
+          "field": "location",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Atlanta, GA",
+          "gold_value": "Atlanta, GA"
+        },
+        {
+          "field": "remote_policy",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "hybrid",
+          "gold_value": "hybrid"
+        },
+        {
+          "field": "employment_type",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "contract",
+          "gold_value": "contract"
+        },
+        {
+          "field": "seniority_level",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "mid",
+          "gold_value": "mid"
+        },
+        {
+          "field": "years_experience_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 3,
+          "gold_value": 3
+        },
+        {
+          "field": "visa_sponsorship",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": true,
+          "gold_value": true
+        },
+        {
+          "field": "required_skills",
+          "correct": null,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "pred_value": [
+            "sql",
+            "python"
+          ],
+          "gold_value": [
+            "sql",
+            "python"
+          ]
+        },
+        {
+          "field": "preferred_skills",
+          "correct": null,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "pred_value": [
+            "tableau",
+            "supply chain"
+          ],
+          "gold_value": [
+            "tableau"
+          ]
+        },
+        {
+          "field": "salary_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 135200.0,
+          "gold_value": 135200.0
+        },
+        {
+          "field": "salary_max",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 176800.0,
+          "gold_value": 176800.0
+        }
+      ],
+      "input_tokens": 2304,
+      "output_tokens": 393,
+      "latency_s": 5.626047833997291
+    },
+    {
+      "posting_id": "003_helix_staff_ml",
+      "strategy": "reasoned",
+      "parsed": true,
+      "parse_error": null,
+      "field_scores": [
+        {
+          "field": "job_title",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Staff Machine Learning Engineer",
+          "gold_value": "Staff Machine Learning Engineer"
+        },
+        {
+          "field": "company",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Helix Health",
+          "gold_value": "Helix Health"
+        },
+        {
+          "field": "location",
+          "correct": false,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "London, UK",
+          "gold_value": "London"
+        },
+        {
+          "field": "remote_policy",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "on_site",
+          "gold_value": "on_site"
+        },
+        {
+          "field": "employment_type",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "full_time",
+          "gold_value": "full_time"
+        },
+        {
+          "field": "seniority_level",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "staff",
+          "gold_value": "staff"
+        },
+        {
+          "field": "years_experience_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 8,
+          "gold_value": 8
+        },
+        {
+          "field": "visa_sponsorship",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": false,
+          "gold_value": false
+        },
+        {
+          "field": "required_skills",
+          "correct": null,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857,
+          "pred_value": [
+            "pytorch",
+            "deep learning",
+            "machine learning",
+            "ml production systems",
+            "technical leadership",
+            "mentoring"
+          ],
+          "gold_value": [
+            "pytorch"
+          ]
+        },
+        {
+          "field": "preferred_skills",
+          "correct": null,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "pred_value": [
+            "dicom",
+            "nifti",
+            "onnx",
+            "tensorrt",
+            "medical imaging"
+          ],
+          "gold_value": [
+            "dicom",
+            "nifti",
+            "onnx",
+            "tensorrt"
+          ]
+        },
+        {
+          "field": "salary_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": null,
+          "gold_value": null
+        },
+        {
+          "field": "salary_max",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": null,
+          "gold_value": null
+        }
+      ],
+      "input_tokens": 2315,
+      "output_tokens": 397,
+      "latency_s": 6.069273582994356
+    },
+    {
+      "posting_id": "004_tideflow_intern",
+      "strategy": "reasoned",
+      "parsed": true,
+      "parse_error": null,
+      "field_scores": [
+        {
+          "field": "job_title",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Software Engineering Intern, Summer 2026",
+          "gold_value": "Software Engineering Intern, Summer 2026"
+        },
+        {
+          "field": "company",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Tideflow",
+          "gold_value": "Tideflow"
+        },
+        {
+          "field": "location",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "San Francisco, CA",
+          "gold_value": "San Francisco, CA"
+        },
+        {
+          "field": "remote_policy",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "hybrid",
+          "gold_value": "hybrid"
+        },
+        {
+          "field": "employment_type",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "internship",
+          "gold_value": "internship"
+        },
+        {
+          "field": "seniority_level",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "intern",
+          "gold_value": "intern"
+        },
+        {
+          "field": "years_experience_min",
+          "correct": false,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": null,
+          "gold_value": 0
+        },
+        {
+          "field": "visa_sponsorship",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": false,
+          "gold_value": false
+        },
+        {
+          "field": "required_skills",
+          "correct": null,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "pred_value": [
+            "go",
+            "rust",
+            "python"
+          ],
+          "gold_value": [
+            "go",
+            "rust",
+            "python"
+          ]
+        },
+        {
+          "field": "preferred_skills",
+          "correct": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pred_value": [
+            "git",
+            "database internals"
+          ],
+          "gold_value": []
+        },
+        {
+          "field": "salary_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 93600.0,
+          "gold_value": 93600.0
+        },
+        {
+          "field": "salary_max",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 93600.0,
+          "gold_value": 93600.0
+        }
+      ],
+      "input_tokens": 2258,
+      "output_tokens": 313,
+      "latency_s": 5.794088416994782
+    },
+    {
+      "posting_id": "005_quantaforge_principal",
+      "strategy": "reasoned",
+      "parsed": true,
+      "parse_error": null,
+      "field_scores": [
+        {
+          "field": "job_title",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Principal Software Engineer \u2014 Platform",
+          "gold_value": "Principal Software Engineer \u2014 Platform"
+        },
+        {
+          "field": "company",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Quanta Forge",
+          "gold_value": "Quanta Forge"
+        },
+        {
+          "field": "location",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "Fully Remote (anywhere)",
+          "gold_value": "Fully Remote (anywhere)"
+        },
+        {
+          "field": "remote_policy",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "remote",
+          "gold_value": "remote"
+        },
+        {
+          "field": "employment_type",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "full_time",
+          "gold_value": "full_time"
+        },
+        {
+          "field": "seniority_level",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": "principal",
+          "gold_value": "principal"
+        },
+        {
+          "field": "years_experience_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 10,
+          "gold_value": 10
+        },
+        {
+          "field": "visa_sponsorship",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": true,
+          "gold_value": true
+        },
+        {
+          "field": "required_skills",
+          "correct": null,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857,
+          "pred_value": [
+            "go",
+            "distributed systems",
+            "networking",
+            "storage",
+            "scheduling",
+            "observability"
+          ],
+          "gold_value": [
+            "go"
+          ]
+        },
+        {
+          "field": "preferred_skills",
+          "correct": null,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "pred_value": [
+            "kubernetes",
+            "rust",
+            "grpc"
+          ],
+          "gold_value": [
+            "kubernetes",
+            "rust",
+            "grpc"
+          ]
+        },
+        {
+          "field": "salary_min",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 250000.0,
+          "gold_value": 250000.0
+        },
+        {
+          "field": "salary_max",
+          "correct": true,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "pred_value": 320000.0,
+          "gold_value": 320000.0
+        }
+      ],
+      "input_tokens": 2400,
+      "output_tokens": 433,
+      "latency_s": 6.063140250000288
+    }
+  ]
+}
